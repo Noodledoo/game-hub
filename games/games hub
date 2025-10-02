@@ -1,0 +1,9 @@
+game-hub/
+├── main.py
+├── games/
+│   ├── __init__.py
+│   ├── snake.py
+│   ├── pong.py
+│   └── space_invaders.py
+├── requirements.txt
+└── README.md
